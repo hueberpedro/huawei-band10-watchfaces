@@ -1,0 +1,54 @@
+{
+    "autor": "Hueber Pedro",
+    "colecao": "Watch faces minimalistas para Huawei Band 10",
+    "dimensoes": {
+        "fundo": "preto",
+        "mostrador_px": "194x368",
+        "pre_visualizacao_px": "582x1104 (3x)"
+    },
+    "dispositivo": "Huawei Band 10",
+    "layout": {
+        "divisor": "linha fina na cor de destaque",
+        "elemento_principal": "hora grande em branco, largura total",
+        "metricas": [
+            "passos",
+            "sono",
+            "batimentos (frequencia cardiaca em bpm)"
+        ],
+        "topo": "iniciais dos dias da semana com o dia atual destacado e data abaixo",
+        "valores_das_pre_visualizacoes": "ficticios, apenas para composicao do layout"
+    },
+    "modelos": [
+        {
+            "cor_de_destaque": "turquesa",
+            "id": "01",
+            "marcador_do_dia": "circulo preenchido",
+            "nome": "Essencial Turquesa"
+        },
+        {
+            "cor_de_destaque": "azul",
+            "id": "02",
+            "marcador_do_dia": "quadrado arredondado",
+            "nome": "Noite Azul"
+        },
+        {
+            "cor_de_destaque": "vermelho",
+            "id": "03",
+            "marcador_do_dia": "sublinhado",
+            "nome": "Pulso Vermelho"
+        },
+        {
+            "cor_de_destaque": "verde",
+            "id": "04",
+            "marcador_do_dia": "circulo preenchido",
+            "nome": "Verde Equilibrio"
+        },
+        {
+            "cor_de_destaque": "violeta",
+            "id": "05",
+            "marcador_do_dia": "quadrado arredondado",
+            "nome": "Violeta Calmo"
+        }
+    ],
+    "observacao": "Catalogo em texto da vitrine. As imagens PNG e o ZIP do pacote original nao estao nesta copia porque o envio aceita apenas arquivos de texto UTF-8."
+}
